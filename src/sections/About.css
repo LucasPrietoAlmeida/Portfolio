@@ -1,0 +1,92 @@
+.about {
+    padding-block: 110px;
+    border-top: 1px solid rgb(148 163 184 / 8%);
+    background: var(--color-background-secondary);
+}
+
+.about__header {
+    margin-bottom: 48px;
+}
+
+.section-title {
+    margin-top: 18px;
+    font-family: var(--font-heading);
+    font-size: clamp(2.2rem, 5vw, 3.4rem);
+    font-weight: 700;
+    letter-spacing: -0.06em;
+}
+
+.section-title span {
+    color: var(--color-accent);
+}
+
+.about__content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+    gap: 64px;
+    align-items: start;
+}
+
+.about__text {
+    display: grid;
+    gap: 22px;
+}
+
+.about__text p {
+    color: var(--color-text-secondary);
+    font-size: 1rem;
+    line-height: 1.9;
+}
+
+.about__highlights {
+    display: grid;
+    gap: 14px;
+}
+
+.about__card {
+    position: relative;
+    padding: 22px 24px;
+    border: 1px solid rgb(148 163 184 / 12%);
+    border-radius: 12px;
+    background: var(--color-surface);
+    transition:
+        border-color 180ms ease,
+        transform 180ms ease;
+}
+
+.about__card-icon {
+    color: var(--color-accent);
+    font-family: var(--font-heading);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+}
+
+.about__card h3 {
+    margin-top: 12px;
+    color: var(--color-text);
+    font-family: var(--font-heading);
+    font-size: 1.05rem;
+}
+
+.about__card p {
+    margin-top: 8px;
+    color: var(--color-text-secondary);
+    font-size: 0.88rem;
+    line-height: 1.7;
+}
+
+@media (max-width: 800px) {
+    .about {
+        padding-block: 80px;
+    }
+
+    .about__content {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 36px;
+    }
+
+    .about__header {
+        margin-bottom: 32px;
+    }
+}
